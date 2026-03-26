@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kesedaran BNPL - Bijak Wang</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --bg-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --glass-bg: rgba(255, 255, 255, 0.9);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: var(--bg-gradient);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #333;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 600px;
+            background: var(--glass-bg);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h1 {
+            color: #1e3a8a;
+            margin-bottom: 10px;
+        }
+
+        p.subtitle {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .link-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .btn {
+            display: block;
+            padding: 15px;
+            text-decoration: none;
+            background: white;
+            color: #1e3a8a;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #1e3a8a;
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+        }
+
+        .awareness-box {
+            margin-top: 30px;
+            padding: 20px;
+            background: #f8fafc;
+            border-radius: 12px;
+            font-size: 0.9rem;
+            text-align: left;
+            border-left: 5px solid #2563eb;
+        }
+
+        footer {
+            margin-top: 20px;
+            font-size: 0.8rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Bijak BNPL 💳</h1>
+    <p class="subtitle">Ketahui hak anda dan urus kewangan dengan lebih bijak. Jangan biarkan hutang mengawal anda.</p>
+
+    <div class="link-grid">
+        <a href="https://www.akpk.org.my" target="_blank" class="btn">AKPK - Khidmat Nasihat Kewangan</a>
+        <a href="https://www.ccob.my" target="_blank" class="btn">CCOB - Kawal Selia Kredit Pengguna</a>
+        <a href="https://ringgitplus.com" target="_blank" class="btn">RinggitPlus - Perbandingan BNPL</a>
+        <a href="https://www.imoney.my" target="_blank" class="btn">iMoney - Tips & Berita BNPL</a>
+    </div>
+
+    <div class="awareness-box">
+        <strong>Peringatan Penting:</strong>
+        <ul>
+            <li>BNPL adalah hutang, bukan duit percuma.</li>
+            <li>Elakkan denda lewat bayar (late fees).</li>
+            <li>Jaga skor kredit untuk masa depan.</li>
+        </ul>
+    </div>
+
+    <footer>
+        &copy; 2026 Kempen Kesedaran Kewangan Digital
+    </footer>
+</div>
+
+</body>
+</html>
